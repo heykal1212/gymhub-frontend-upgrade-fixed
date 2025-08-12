@@ -1,0 +1,13 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{--bg:#0b0f17;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--primary:#f97316}
+html,body{height:100%;background:var(--bg);color:var(--text)}
+a{color:var(--primary)}
+.card{background:var(--card);border:1px solid #1f2937;border-radius:1rem}
+.input,.select{background:#0f1420;border:1px solid #1f2937;border-radius:.75rem;padding:.6rem;color:#fff;width:100%}
+.btn{background:#f97316;color:#111827;border-radius:.75rem;padding:.6rem .9rem}
+.table{width:100%;font-size:.9rem}
+.table th,.table td{padding:.5rem;border-bottom:1px solid #1f2937}

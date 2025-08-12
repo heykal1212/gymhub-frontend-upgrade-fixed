@@ -1,0 +1,1 @@
+export default function Page(){return(<div className="card p-6"><h2 className="text-lg font-semibold mb-2">Payments</h2><p className="text-sm text-[var(--muted)]">Cash & Stripe UI comes in A.1. Backend endpoints ready.</p></div>);}

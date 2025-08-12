@@ -1,0 +1,1 @@
+export default function Page(){return(<div className="card p-6"><h2 className="text-lg font-semibold mb-2">Exercises</h2><p className="text-sm text-[var(--muted)]">Library/search arrives in B.</p></div>);}
